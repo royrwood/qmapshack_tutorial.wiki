@@ -8,7 +8,7 @@ Welcome to the qmapshack_tutorial wiki!
 
 Here is "waypoints_wtf.png"
 
-![image](https://github.com/royrwood/qmapshack_tutorial/mages/waypoints_wtf.png)
+![image](https://github.com/royrwood/qmapshack_tutorial/images/waypoints_wtf.png)
 
 
 * item 1
