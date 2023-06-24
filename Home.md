@@ -27,7 +27,9 @@ With only the "Maps" and "Workspaces" sub-windows showing, the display is simple
 
 # Activate Maps
 
-At this point, you probably want to start showing some maps, similar to what you see in most online mapping applications. QMapShack supports several types of maps, though you have to tell it where to look for map files.  You can choose the "Setup Map Paths" option under the "File" menu, or click the blue link in the "Give me a path..." message in the "Give it a home" paragraph of the "Welcome" text in the main sub-window of the workspace.  Once you pick a folder location, QMapShack will create several sub-folders it will need.  In the screenshot below, you can see that I chose to create a folder called "QMapShack Data" in my Windows "Documents" folder.
+At this point, you probably want to start showing some maps, similar to what you see in most online mapping applications. QMapShack supports several types of maps, though you have to tell it where to look for map files.  You can choose the "Setup Map Paths" option under the "File" menu, or click the blue link in the "Give me a path..." message in the "Give it a home" paragraph of the "Welcome" text in the main sub-window of the workspace.  
+
+Once you pick a folder location, QMapShack will create several sub-folders it will need.  In the screenshot below, you can see that I chose to create a folder called "QMapShack Data" in my Windows "Documents" folder.
 
 ![image](images/040_Folder_Setup.PNG)
 
@@ -39,7 +41,14 @@ Once QMapShack reloads the available maps, your display will look like this:
 
 ![image](images/042_Online_Maps_Installed.png)
 
+Next, right-click on the OpenStreetMap entry in the Maps sub-window and choose to activate it.  QMapShack will start fetching map "image tiles" from the OpenStreetMap server.  This may take a few seconds, but eventually it should load the entire map image.  
 
+![image](images/043_OpenStreetMap_Loading_Tiles.png)
+
+![image](images/044_OpenStreetMap_Activated.png)
+
+
+Once that's working, you can zoom in and out with your mouse scroll wheel or the "+" and "-" keyboard shortcuts.  You can pan the map by clicking and dragging with your mouse, or by using the keyboard arrow keys.
 
 
 
