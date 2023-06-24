@@ -47,7 +47,21 @@ Next, right-click on the OpenStreetMap entry in the Maps sub-window and choose t
 
 ![image](images/044_OpenStreetMap_Activated.png)
 
+**NOTE: The "WorldSat" map that is installed at the time I write this (2023/06/24) is broken!  I include information below on how to fix that!
+
 
 Once that's working, you can zoom in and out with your mouse scroll wheel or the "+" and "-" keyboard shortcuts.  You can pan the map by clicking and dragging with your mouse, or by using the keyboard arrow keys.
+
+# Multiple Active Maps
+
+You can enable additional maps by right-clicking them in the Maps sub-window, as shown.  QMapShack layers multiples maps in the order shown in the Maps sub-window, so the ones lowest in the list are painted above the ones higher in the list. 
+
+![image](images/045_Enable_OpenCycleMap.png)
+
+![image](images/046_Enable_OpenCycleMap.png)
+
+You can adjust the opacity of maps by clicking the black triangle on the left of the map name, and moving the slider as shown:
+
+![image](images/047_Multiple_Maps_Opacity.png)
 
 
