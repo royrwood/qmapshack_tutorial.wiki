@@ -7,7 +7,7 @@ Welcome to the qmapshack_tutorial wiki
 - mention of warnings from Windows/OSX about untrusted application
 
 
-# Initial Display
+# Configure Window Layout
 
 After you install and launch QMapShack, the first display looks like this:
 
@@ -24,6 +24,23 @@ Finally, drag the "Workspaces" sub-window over to the left, and position it unde
 With only the "Maps" and "Workspaces" sub-windows showing, the display is simpler, and includes only what we need to get started.
 
 ![image](images/013_Only_Map_and_Workspace_Panels.png)
+
+# Activate Maps
+
+At this point, you probably want to start showing some maps, similar to what you see in most online mapping applications. QMapShack supports several types of maps, though you have to tell it where to look for map files.  You can choose the "Setup Map Paths" option under the "File" menu, or click the blue link in the "Give me a path..." message in the "Give it a home" paragraph of the "Welcome" text in the main sub-window of the workspace.  Once you pick a folder location, QMapShack will create several sub-folders it will need.  In the screenshot below, you can see that I chose to create a folder called "QMapShack Data" in my Windows "Documents" folder.
+
+![image](images/040_Folder_Setup.PNG)
+
+With the "Maps" folder setup, you can now use the quick setup feature to add some online maps such as OpenStreetMap.  Click the link "for impatient users" in the "Maps!" paragraph of the "Welcome" text; QMapShack will add some data files to your maps folder.  You may have to right-click in the "Maps" sub-window and choose to reload the maps like this:
+
+![image](images/041_Reload_Maps.png)
+
+Once QMapShack reloads the available maps, your display will look like this:
+
+![image](images/042_Online_Maps_Installed.png)
+
+
+
 
 
 
