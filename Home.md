@@ -1,7 +1,22 @@
-Welcome to the qmapshack_tutorial wiki!
+Welcome to the qmapshack_tutorial wiki
 
 
-# Section 1
+# Installing QMapShack
+
+- link to github wiki and download, quick description of install process on Linux, Windows, OSX
+- mention of warnings from Windows/OSX about untrusted application
+
+
+# Initial Display
+
+After you install and launch QMapShack, the first display looks like this:
+
+![image](https://github.com/royrwood/qmapshack_tutorial/assets/11411799/600fdcbe-81a2-445c-8120-7ca4f817f1af)
+
+
+
+
+
 
 This section has an image:
 
