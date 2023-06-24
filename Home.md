@@ -51,26 +51,3 @@ Next, right-click on the OpenStreetMap entry in the Maps sub-window and choose t
 Once that's working, you can zoom in and out with your mouse scroll wheel or the "+" and "-" keyboard shortcuts.  You can pan the map by clicking and dragging with your mouse, or by using the keyboard arrow keys.
 
 
-
-
-
-
-
-This section has an image:
-
-![image](https://github.com/royrwood/qmapshack_tutorial/assets/11411799/b90584d6-abaf-4249-8c2a-840c5218f58d)
-
-
-Here is "waypoints_wtf.png"
-
-![image](images/waypoints_wtf.png)
-
-
-* item 1
-* item 2
-* item 3
-
-
-# Section 2
-
-This is section two.
