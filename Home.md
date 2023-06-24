@@ -51,7 +51,7 @@ Once that's working, you can zoom in and out with your mouse scroll wheel or the
 
 ---
 
-**NOTE: The "WorldSat" map that is installed at the time I write this (2023/06/24) is broken!  I include information below on how to fix that!**
+**NOTE: The "WorldSat" map that is installed at the time I write this (2023/06/24) is broken!  I include information below on how to fix that! (TL;DR: Change the "http" links to "https" in the .wmts file)**
 
 ---
 
