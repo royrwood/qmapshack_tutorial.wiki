@@ -21,6 +21,10 @@ Finally, drag the "Workspaces" sub-window over to the left, and position it unde
 
 ![image](images/012_Dragging_Workspace_Panel.png)
 
+With only the "Maps" and "Workspaces" sub-windows showing, the display is simpler, and includes only what we need to get started.
+
+![image](images/013_Only_Map_and_Workspace_Panels.png)
+
 
 
 
