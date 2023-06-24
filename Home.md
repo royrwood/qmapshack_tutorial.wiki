@@ -11,7 +11,15 @@ Welcome to the qmapshack_tutorial wiki
 
 After you install and launch QMapShack, the first display looks like this:
 
-![image](https://github.com/royrwood/qmapshack_tutorial/assets/11411799/600fdcbe-81a2-445c-8120-7ca4f817f1af)
+![image](images/010_Initial_Display.png)
+
+The default display shows all the sub-windows, which is a little overwhelming at first.  I suggest closing off all the sub-windows except for "Maps" and "Workspaces".
+
+![image](images/011_Start_Closing_Panels.png)
+
+Finally, drag the "Workspaces" sub-window over to the left, and position it under "Maps".  As shown in the "Welcome" text, you can grab the handle/titlebar of a sub-window and drag it to a different docking position.
+
+![image](images/012_Dragging_Workspace_Panel.png)
 
 
 
