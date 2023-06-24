@@ -50,7 +50,9 @@ Next, right-click on the OpenStreetMap entry in the Maps sub-window and choose t
 Once that's working, you can zoom in and out with your mouse scroll wheel or the "+" and "-" keyboard shortcuts.  You can pan the map by clicking and dragging with your mouse, or by using the keyboard arrow keys.
 
 ---
+
 **NOTE: The "WorldSat" map that is installed at the time I write this (2023/06/24) is broken!  I include information below on how to fix that!**
+
 ---
 
 
