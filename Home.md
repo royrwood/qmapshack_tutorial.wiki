@@ -73,14 +73,9 @@ Once you have the corrected *WorldSat.wmts* map file in-place, you can activate 
 
 # Multiple Active Maps
 
-You can enable additional maps by right-clicking them in the Maps sub-window, as shown.  QMapShack layers multiples maps in the order shown in the Maps sub-window, so the ones lowest in the list are painted above the ones higher in the list. 
+You can enable additional maps by right-clicking them in the Maps sub-window.  
 
-![image](images/045_Enable_OpenCycleMap.png)
+QMapShack layers multiples maps in the order shown in the Maps sub-window, so the ones lowest in the list are painted above the ones higher in the list. You can adjust the opacity of maps by clicking the black triangle on the left of the map name, and moving the slider as shown below:
 
-![image](images/046_Enable_OpenCycleMap.png)
-
-You can adjust the opacity of maps by clicking the black triangle on the left of the map name, and moving the slider as shown:
-
-![image](images/047_Multiple_Maps_Opacity.png)
-
+![image](images/045_Activate_Multiple_Maps.gif)
 
