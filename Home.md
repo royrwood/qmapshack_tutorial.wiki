@@ -32,7 +32,7 @@ With only the "Maps" and "Workspaces" sub-windows showing, the display is simple
 
 At this point, you probably want to start showing some maps, similar to what you see in most online mapping applications. QMapShack supports several types of maps, though you have to tell it where to look for map files.  You can choose the "Setup Map Paths" option under the "File" menu, or click the blue link in the "Give me a path..." message in the "Give it a home" paragraph of the "Welcome" text in the main sub-window of the workspace.  
 
-Once you pick a folder location, QMapShack will create several sub-folders it will need.  In the screenshot below, you can see that I chose to create a folder called "qmapshack" in my home folder, but you can name it whatever you like and place it wherever you want on your system.
+Once you pick a folder location, QMapShack will create several sub-folders it will need.  In the screenshot below, you can see that I chose to create a folder called "qmapshack" in my home folder, but you can name it whatever you like and place it wherever you want on your system.  As you can see in the screenshot, QMapShack creates several folders inside the main config folder.
 
 ![image](images/040_Folder_Config.PNG)
 
