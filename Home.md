@@ -11,7 +11,7 @@ The QMapShack installer can be downloaded [from github](https://github.com/Mapro
 
 Installation instructions are also [on github](https://github.com/Maproom/qmapshack/wiki/DocQuickStartEnglish#installation).
 
-The **TL;DR** is to download the installer for the latest release for Windows or OSX and run it as usual (you will likely get lots of warnings about running unsigned applications).  For Linux, you can download a release and manually install it, or use your distro's installer, assuming QMapShack is available in your distro's software repo.
+The **TL;DR** is to download the installer for the latest release for Windows or OSX and run it as usual (note that you will get lots of warnings about running unsigned applications).  For Linux, you can download a release and manually install it, or use your distro's installer, assuming QMapShack is available in your distro's software repo.
 
 
 # Configure Window Layout
