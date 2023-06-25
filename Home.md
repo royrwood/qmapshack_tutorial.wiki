@@ -13,30 +13,30 @@ After you install and launch QMapShack, the first display looks like this:
 
 ![image](images/010_Initial_Display.png)
 
-The default display shows all the sub-windows, which is a little overwhelming at first.  I suggest closing off all the sub-windows except for "*Maps*" and "*Workspaces*".
+The default display shows all the sub-windows, which is a little overwhelming at first.  I suggest closing off all the sub-windows except for *"Maps"* and *"Workspaces"*.
 
 ![image](images/011_Closed_Subwindows.png)
 
-Finally, drag the "*Workspaces*" sub-window over to the left, and position it under "*Map*s".  
+Finally, drag the *"Workspaces"* sub-window over to the left, and position it under *"Maps"*.  
 
 As shown in the "**Welcome**" text, you can grab the handle/titlebar of a sub-window and drag it to a different docking position.
 
 ![image](images/012_Drag_Workspace_Subwindow.gif)
 
-With only the "*Maps*" and "*Workspaces*" sub-windows showing, the display is simpler, and includes only what we need to get started.
+With only the *"Maps"* and *"Workspaces"* sub-windows showing, the display is simpler, and includes only what we need to get started.
 
 ![image](images/013_Only_Map_and_Workspace_Panels.png)
 
 
 # Activate Maps
 
-At this point, you probably want to start showing some maps, similar to what you see in most online mapping applications. QMapShack supports several types of maps, though you have to tell it where to look for map files.  You can choose the "*Setup Map Paths*" option under the "**File**" menu, or click the blue link in the "*Give me a path...*" message in the "**Give it a home**" paragraph of the "**Welcome**" text in the main sub-window of the workspace.  
+At this point, you probably want to start showing some maps, similar to what you see in most online mapping applications. QMapShack supports several types of maps, though you have to tell it where to look for map files.  You can choose the *"Setup Map Paths"* option under the "**File**" menu, or click the blue link in the *"Give me a path..."* message in the "**Give it a home**" paragraph of the "**Welcome**" text in the main sub-window of the workspace.  
 
-Once you pick a folder location, QMapShack will create several sub-folders it needs.  In the screenshot below, you can see that I chose to create a folder called "*qmapshack*" in my home folder, but you can name it whatever you like and place it wherever you want on your system.  As you can see in the screenshot, QMapShack creates several folders inside the main config folder.
+Once you pick a folder location, QMapShack will create several sub-folders it needs.  In the screenshot below, you can see that I chose to create a folder called *"qmapshack"* in my home folder, but you can name it whatever you like and place it wherever you want on your system.  As you can see in the screenshot, QMapShack creates several folders inside the main configuration folder.
 
 ![image](images/040_Folder_Config.PNG)
 
-With the "*Maps*" folder configured, you can now use the quick setup feature to add some online maps such as OpenStreetMap.  Click the link "*for impatient users*" in the "**Maps!**" paragraph of the "**Welcome**" text; QMapShack will add some data files to your maps folder.
+With the *"Maps"* folder configured, you can now use the quick setup feature to add some online maps such as OpenStreetMap.  Click the link *"for impatient users"* in the "**Maps!**" paragraph of the "**Welcome**" text; QMapShack will add some data files to your maps folder.
 
 ![image](images/041_Install_Online_Maps.gif)
 
@@ -59,11 +59,13 @@ Once that's working, you can zoom in and out with your mouse scroll wheel or the
 
 # Broken "WorldSat" Map
 
-The *WorldSat.wmts* file that currently ships with QMapShack uses "*http*" URLs instead of "*https*" URLs, so it does not work.  To fix that, you can manually edit the *WorldSat.wmts* and *WorldTopo.wmts* files in your Maps folder, or [download replacement files here](https://github.com/Maproom/qmapshack/issues/522#issuecomment-1134207805).
+The *WorldSat.wmts* file that currently ships with QMapShack uses *"http"* URLs instead of *"https"* URLs, so it does not work.  To fix that, you can manually edit the *WorldSat.wmts* and *WorldTopo.wmts* files in your Maps folder, or [download replacement files here](https://github.com/Maproom/qmapshack/issues/522#issuecomment-1134207805).
 
-You can edit the files in your *Maps* folder using any text editor.  If you really mess them up, just delete the files and have QMapShack reinstall them again.
+You can edit the files in your *"Maps"* folder using any text editor.  If you really mess them up, just delete the files and have QMapShack reinstall them again.
 
-If you download the *.zip* file from the link, you'll have to unpack the zipped files into your *Maps* folder.
+If you download the *.zip* file from the link, you'll have to unpack the zipped files into your *"Maps"* folder.
+
+In either case, you'll have to right-click the *"Maps"* window and have QMapShack reload the maps.
 
 Once you have the corrected *WorldSat.wmts* map file in-place, you can activate it like any other map.
 
@@ -73,9 +75,9 @@ Once you have the corrected *WorldSat.wmts* map file in-place, you can activate 
 
 # Multiple Active Maps
 
-You can enable additional maps by right-clicking them in the Maps sub-window.  
+You can enable additional maps by right-clicking them in the *"Maps"* sub-window and choosing *"Activate"*.  
 
-QMapShack layers multiples maps in the order shown in the Maps sub-window, so the ones lowest in the list are painted above the ones higher in the list. You can adjust the opacity of maps by clicking the black triangle on the left of the map name, and moving the slider as shown below:
+QMapShack layers multiples maps in the order shown in the *"Maps"* sub-window, so the ones lowest in the list are painted above the ones higher in the list. You can adjust the opacity of maps by clicking the black triangle on the left of the map name, and moving the slider as shown below:
 
 ![image](images/045_Activate_Multiple_Maps.gif)
 
