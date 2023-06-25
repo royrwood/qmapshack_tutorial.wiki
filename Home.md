@@ -43,11 +43,11 @@ Once QMapShack reloads the available maps, your display will look like this:
 
 ![image](images/042_Online_Maps_Installed_Disabled.png)
 
-Next, right-click on the OpenStreetMap entry in the Maps sub-window and choose to activate it.  QMapShack will start fetching map "image tiles" from the OpenStreetMap server.  This may take a few seconds, but eventually it should load the entire map image.  
+Next, right-click on the OpenStreetMap entry in the Maps sub-window and choose to activate it.  QMapShack will start fetching map "image tiles" from the OpenStreetMap server.  This may take a few seconds, but eventually it should load the entire map image.
 
-![image](images/043_OpenStreetMap_Loading_Tiles.png)
+*Note: In the gif below, I activate the OpenCycleMap since OpenStreetMap was not working this morning.  OpenStreetMap usually works well, so I'll try to remember to redo the screen capture later...* 
 
-![image](images/044_OpenStreetMap_Activated.png)
+![image](images/043_Activate_Map_Loading_Tiles.gif)
 
 Once that's working, you can zoom in and out with your mouse scroll wheel or the "+" and "-" keyboard shortcuts.  You can pan the map by clicking and dragging with your mouse, or by using the keyboard arrow keys.
 
