@@ -36,9 +36,9 @@ Once you pick a folder location, QMapShack will create several sub-folders it wi
 
 ![image](images/040_Folder_Config.PNG)
 
-With the "Maps" folder configured, you can now use the quick setup feature to add some online maps such as OpenStreetMap.  Click the link "for impatient users" in the "Maps!" paragraph of the "Welcome" text; QMapShack will add some data files to your maps folder.  You may have to right-click in the "Maps" sub-window and choose to reload the maps like this:
+With the "Maps" folder configured, you can now use the quick setup feature to add some online maps such as OpenStreetMap.  Click the link "for impatient users" in the "Maps!" paragraph of the "Welcome" text; QMapShack will add some data files to your maps folder.
 
-![image](images/041_Reload_Maps.gif)
+![image](images/041_Install_Online_Maps.gif)
 
 Once QMapShack reloads the available maps, your display will look like this:
 
