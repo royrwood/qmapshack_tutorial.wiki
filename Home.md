@@ -36,7 +36,7 @@ Once you pick a folder location, QMapShack will create several sub-folders it ne
 
 ![image](images/040_Folder_Config.PNG)
 
-With the "*Maps*" folder configured, you can now use the quick setup feature to add some online maps such as OpenStreetMap.  Click the link "*for impatient users*" in the "**Maps!**" paragraph of the "Welcome" text; QMapShack will add some data files to your maps folder.
+With the "*Maps*" folder configured, you can now use the quick setup feature to add some online maps such as OpenStreetMap.  Click the link "*for impatient users*" in the "**Maps!**" paragraph of the "**Welcome**" text; QMapShack will add some data files to your maps folder.
 
 ![image](images/041_Install_Online_Maps.gif)
 
@@ -61,7 +61,11 @@ Once that's working, you can zoom in and out with your mouse scroll wheel or the
 
 The *WorldSat.wmts* file that currently ships with QMapShack uses "*http*" URLs instead of "*https*" URLs, so it does not work.  To fix that, you can manually edit the *WorldSat.wmts* and *WorldTopo.wmts* files in your Maps folder, or [download replacement files here](https://github.com/Maproom/qmapshack/issues/522#issuecomment-1134207805).
 
-With the corrected *WorldSat.wmts* map file in-place, you can activate it like any other map.
+You can edit the files in your *Maps* folder using any text editor.  If you really mess them up, just delete the files and have QMapShack reinstall them again.
+
+If you download the *.zip* file from the link, you'll have to unpack the zipped files into your *Maps* folder.
+
+Once you have the corrected *WorldSat.wmts* map file in-place, you can activate it like any other map.
 
 ![image](images/050_Activate_WorldSat.gif)
 
