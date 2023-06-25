@@ -15,7 +15,7 @@ After you install and launch QMapShack, the first display looks like this:
 
 The default display shows all the sub-windows, which is a little overwhelming at first.  I suggest closing off all the sub-windows except for "Maps" and "Workspaces".
 
-![image](images/011_Start_Closing_Panels.png)
+![image](images/011_Closed_Subwindows.png)
 
 Finally, drag the "Workspaces" sub-window over to the left, and position it under "Maps".  As shown in the "Welcome" text, you can grab the handle/titlebar of a sub-window and drag it to a different docking position.
 
