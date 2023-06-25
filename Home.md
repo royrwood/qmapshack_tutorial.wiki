@@ -27,6 +27,7 @@ With only the "Maps" and "Workspaces" sub-windows showing, the display is simple
 
 ![image](images/013_Only_Map_and_Workspace_Panels.png)
 
+
 # Activate Maps
 
 At this point, you probably want to start showing some maps, similar to what you see in most online mapping applications. QMapShack supports several types of maps, though you have to tell it where to look for map files.  You can choose the "Setup Map Paths" option under the "File" menu, or click the blue link in the "Give me a path..." message in the "Give it a home" paragraph of the "Welcome" text in the main sub-window of the workspace.  
@@ -53,9 +54,19 @@ Once that's working, you can zoom in and out with your mouse scroll wheel or the
 
 ---
 
-**NOTE: The "WorldSat" map that is installed at the time I write this (2023/06/24) is broken!  I include information below on how to fix that! (*TL;DR: Change the "http" links to "https" in the .wmts file*)**
+**NOTE: The "WorldSat" map that is installed at the time I write this (2023/06/24) is broken!  Read the next section for an easy fix**
 
 ---
+
+
+# Broken "WorldSat" Map
+
+The .wmts file that is currently shipping with QMapShack uses "http" URLs instead of "https" URLs, so it does not work.  To fix that, you can manually edit the "WorldSat.wmts" and "WorldTopo.wmts" files in your Maps folder, or [download replacement files here](https://github.com/Maproom/qmapshack/issues/522#issuecomment-1134207805).
+
+With the corrected WorldSat.wmts map file in-place, you can activate it like any other map.
+
+![image](images/050_Activate_WorldSat.gif)
+
 
 
 # Multiple Active Maps
