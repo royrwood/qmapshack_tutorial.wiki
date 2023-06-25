@@ -3,8 +3,11 @@ Welcome to the qmapshack_tutorial wiki
 
 # Installing QMapShack
 
-- link to github wiki and download, quick description of install process on Linux, Windows, OSX
-- mention of warnings from Windows/OSX about untrusted application
+The QMapShack installer can be downloaded [from github](https://github.com/Maproom/qmapshack/releases).
+
+Installation instructions are also [on github](https://github.com/Maproom/qmapshack/wiki/DocQuickStartEnglish#installation).
+
+The **TL;DR** is to download the installer for the latest release for Windows or OSX and run it as usual (you will likely get lots of warnings about running unsigned applications).  For Linux, you can download a release and manually install it, or use your distro's installer, assuming QMapShack is available in your distro's software repo.
 
 
 # Configure Window Layout
@@ -80,4 +83,14 @@ You can enable additional maps by right-clicking them in the *"Maps"* sub-window
 QMapShack layers multiples maps in the order shown in the *"Maps"* sub-window, so the ones lowest in the list are painted above the ones higher in the list. You can adjust the opacity of maps by clicking the black triangle on the left of the map name, and moving the slider as shown below:
 
 ![image](images/045_Activate_Multiple_Maps.gif)
+
+
+# TO DO
+
+- Adding a Garmin .img map 
+- Creating tracks from scratch
+- Importing tracks from a Garmin GPS
+- Editing imported GPS tracks
+- Adding a personal API key to OpenCycleMap and OSM Topo
+- Adding the Canadian topo map .tms file
 
