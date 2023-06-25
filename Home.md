@@ -16,7 +16,7 @@ After you install and launch QMapShack, the first display looks like this:
 
 ![image](images/010_Initial_Display.png)
 
-The default display shows all the sub-windows, which is a little overwhelming at first.  I suggest closing off all the sub-windows except for *"Maps"* and *"Workspaces"*.
+The default display shows all available sub-windows, which is a little overwhelming at first.  I suggest closing off all the sub-windows except for *"Maps"* and *"Workspaces"*.
 
 ![image](images/011_Closed_Subwindows.png)
 
