@@ -19,7 +19,7 @@ The default display shows all the sub-windows, which is a little overwhelming at
 
 Finally, drag the "Workspaces" sub-window over to the left, and position it under "Maps".  As shown in the "Welcome" text, you can grab the handle/titlebar of a sub-window and drag it to a different docking position.
 
-![image](images/012_Dragging_Workspace_Panel_Video.webm)
+![image](images/012_Dragging_Workspace_Panel.gif)
 
 With only the "Maps" and "Workspaces" sub-windows showing, the display is simpler, and includes only what we need to get started.
 
