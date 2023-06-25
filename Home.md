@@ -1,6 +1,3 @@
-Welcome to the qmapshack_tutorial wiki
-
-
 # Installing QMapShack
 
 The QMapShack installer can be downloaded [from github](https://github.com/Maproom/qmapshack/releases).
