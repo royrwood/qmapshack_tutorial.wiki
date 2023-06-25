@@ -33,7 +33,7 @@ At this point, you probably want to start showing some maps, similar to what you
 
 Once you pick a folder location, QMapShack will create several sub-folders it will need.  In the screenshot below, you can see that I chose to create a folder called "QMapShack Data" in my Windows "Documents" folder.
 
-![image](images/040_Folder_Setup.PNG)
+![image](images/040_Folder_Config.PNG)
 
 With the "Maps" folder setup, you can now use the quick setup feature to add some online maps such as OpenStreetMap.  Click the link "for impatient users" in the "Maps!" paragraph of the "Welcome" text; QMapShack will add some data files to your maps folder.  You may have to right-click in the "Maps" sub-window and choose to reload the maps like this:
 
