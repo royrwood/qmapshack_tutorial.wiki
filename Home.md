@@ -41,7 +41,7 @@ With the "Maps" folder configured, you can now use the quick setup feature to ad
 
 Once QMapShack reloads the available maps, your display will look like this:
 
-![image](images/042_Online_Maps_Installed.png)
+![image](images/042_Online_Maps_Installed_Disabled.png)
 
 Next, right-click on the OpenStreetMap entry in the Maps sub-window and choose to activate it.  QMapShack will start fetching map "image tiles" from the OpenStreetMap server.  This may take a few seconds, but eventually it should load the entire map image.  
 
