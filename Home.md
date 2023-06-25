@@ -1,3 +1,10 @@
+# A Gentle Introduction to QMapShack
+
+The [QMapShack main wiki](https://github.com/Maproom/qmapshack/wiki) has lots of detailed information about the application.  The wiki is especially useful for those familiar with the app.
+
+This tutorial is intended for those with no experience using QMapShack, and covers only the basic functionality that users will need to get started.  Once you understand the basics here, you can then rely on the main wiki for more complex features.
+
+
 # Installing QMapShack
 
 The QMapShack installer can be downloaded [from github](https://github.com/Maproom/qmapshack/releases).
