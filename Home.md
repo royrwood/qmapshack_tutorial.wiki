@@ -91,6 +91,7 @@ QMapShack layers multiples maps in the order shown in the *"Maps"* sub-window, s
 
 # TO DO
 
+- YouTube version of the tutorial
 - Adding a Garmin .img map 
 - Creating tracks from scratch
 - Importing tracks from a Garmin GPS
