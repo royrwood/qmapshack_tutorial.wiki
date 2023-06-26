@@ -121,6 +121,8 @@ Google clearly forbids using redistributing their mapping data for commercial us
 
 After you add the file, reload the maps and activate the Google map like any of the other maps discussed in this tutorial.
 
+![image](images/070_Activate_Google_Map.gif)
+
 
 
 # TO DO
