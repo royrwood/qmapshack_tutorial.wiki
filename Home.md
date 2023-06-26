@@ -89,6 +89,20 @@ QMapShack layers multiples maps in the order shown in the *"Maps"* sub-window, s
 ![image](images/045_Activate_Multiple_Maps.gif)
 
 
+# Adding a Garmin Map
+
+If you have a Garmin GPS, you can use its maps with QMapShack.  Connect the GPS unit to your computer via USB and then copy the .img file from the *"Garmin"* directory to your *"Maps"* directory.  In the screenshots below, you can see the files on my Garmin, and the file named *"gmapsupp.img"* that I copied to my QMapShack *"Maps"* directory. 
+
+![image](images/060_Garmin_Files.png)
+
+![image](images/060_Add_Garmin_Map.png)
+
+Once the map is copied into place, you can activate it like any other map, as shown below:
+
+![image](images/061_Activate_Garmin_map.gif)
+
+
+
 # TO DO
 
 - YouTube version of the tutorial
