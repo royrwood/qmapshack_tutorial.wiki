@@ -124,14 +124,20 @@ After you add the file, reload the maps and activate the Google map like any of 
 ![image](images/070_Activate_Google_Map.gif)
 
 
+# Maps For Other Regions
+
+The QMapShack wiki has [map files for other regions](https://github.com/Maproom/qmapshack/wiki/DocMapDemSources#other-regions) that can be downloaded and added to your *"Maps"* folder.
+
+And the QMapShack FAQ has a [great section on map files](https://github.com/Maproom/qmapshack/wiki/DocFaqMaps#user-content-how-to-build-the-url-when-using-wms-via-tms).
+
+
 
 # TO DO
 
 - YouTube version of the tutorial
-- Adding a Garmin .img map 
-- Creating tracks from scratch
 - Importing tracks from a Garmin GPS
 - Editing imported GPS tracks
+- Creating tracks from scratch
 - Adding a personal API key to OpenCycleMap and OSM Topo
 - Adding the Canadian topo map .tms file
 
