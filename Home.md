@@ -102,6 +102,26 @@ Once the map is copied into place, you must reload the maps list before you can 
 ![image](images/061_Activate_Garmin_map.gif)
 
 
+# Adding Google Satellite Map Support
+
+Google clearly forbids using redistributing their mapping data for commercial use, but you are probably okay to make personal use of it.  The WorldSat imagery is so good that you probably don't need to use Google data; however, if you want to use Google imagery, then add a file called something like *"google.tms"* to your *"Maps"* folder, and place this in the file:
+
+        <TMS>
+        <Title>Google</Title>
+        <MinZoomLevel>1</MinZoomLevel>
+        <MaxZoomLevel>22</MaxZoomLevel>
+        <Layer idx="0">
+            <Title>Google Sat Map</Title>
+            <ServerUrl>https://mt.google.com/vt/lyrs=s&amp;x=%2&amp;y=%3&amp;z=%1</ServerUrl>
+            <MinZoomLevel>1</MinZoomLevel>
+            <MaxZoomLevel>22</MaxZoomLevel>
+        </Layer>
+        <Copyright>Google</Copyright>
+    </TMS>
+
+After you add the file, reload the maps and activate the Google map like any of the other maps discussed in this tutorial.
+
+
 
 # TO DO
 
