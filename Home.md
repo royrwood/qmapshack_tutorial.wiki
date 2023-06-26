@@ -97,7 +97,7 @@ If you have a Garmin GPS, you can use its maps with QMapShack.  Connect the GPS 
 
 ![image](images/060_Add_Garmin_Map.png)
 
-Once the map is copied into place, you can activate it like any other map, as shown below:
+Once the map is copied into place, you must reload the maps list, and then can activate your Garmin map as shown below:
 
 ![image](images/061_Activate_Garmin_map.gif)
 
