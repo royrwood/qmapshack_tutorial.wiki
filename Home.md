@@ -148,9 +148,11 @@ The default *OpenCycleMap* map displays a watermark about a missing API key.  If
         <Copyright>Map data: (c) OpenStreetMap contributors, ODbL | Rendering: (c) OpenCycleMap , CC-BY-SA</Copyright>
     </TMS>
 
-After you modify the *"OpenCycleMap.tms"* file, reload the maps folder as usual, and then activate the *OpenCycleMaps* map.
+After you modify the *"OpenCycleMap.tms"* file, reload the maps folder as usual, and then activate the *OpenCycleMaps* map.  You should no longer have the API key watermark on the map tiles.
 
 ![image](images/080_OpenCycleMap_With_API_Key.png)
+
+Thunderforest provides some other useful maps, and most of them also require an API key for clean map tiles.
 
 
 
@@ -160,6 +162,5 @@ After you modify the *"OpenCycleMap.tms"* file, reload the maps folder as usual,
 - Importing tracks from a Garmin GPS
 - Editing imported GPS tracks
 - Creating tracks from scratch
-- Adding a personal API key to OpenCycleMap and OSM Topo
 - Adding the Canadian topo map .tms file
 
