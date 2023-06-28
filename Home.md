@@ -133,7 +133,11 @@ And the QMapShack FAQ has a [great section on map files](https://github.com/Mapr
 
 # API Key for OpenCycleMaps (and maybe others?)
 
-The default *OpenCycleMap* map displays a watermark about a missing API key.  If that bothers you, sign up for a *"Hobby Project"* account at [Thunderforest](https://www.thunderforest.com/) and get your API key from your user dashboard.  Once you have the API key, edit the *"OpenCycleMap.tms"* file in your map folder and add the 32-character API key to the URL as shown below.  Note that *"abcdef01234567890123456789abcdef"* is not a real API key!
+The default *OpenCycleMap* map displays a watermark about a missing API key.  
+
+![image](images/080_OpenCycleMap_Without_API_Key.png)
+
+If that bothers you, sign up for a *"Hobby Project"* account at [Thunderforest](https://www.thunderforest.com/) and get your API key from your user dashboard.  Once you have the API key, edit the *"OpenCycleMap.tms"* file in your map folder and add the 32-character API key to the URL as shown below.  Note that *"abcdef01234567890123456789abcdef"* is not a real API key!
 
     <TMS>
         <Title>Opencyclemap</Title>
