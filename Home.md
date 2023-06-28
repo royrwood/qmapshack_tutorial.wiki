@@ -131,6 +131,28 @@ The QMapShack wiki has [map files for other regions](https://github.com/Maproom/
 And the QMapShack FAQ has a [great section on map files](https://github.com/Maproom/qmapshack/wiki/DocFaqMaps#user-content-how-to-build-the-url-when-using-wms-via-tms).
 
 
+# API Key for OpenCycleMaps (and maybe others?)
+
+The default *OpenCycleMap* map displays a watermark about a missing API key.  If that bothers you, sign up for a *"Hobby Project"* account at [Thunderforest](https://www.thunderforest.com/) and get your API key from your user dashboard.  Once you have the API key, edit the *"OpenCycleMap.tms"* file in your map folder and add the 32-character API key to the URL as shown below.  Note that *"abcdef01234567890123456789abcdef"* is not a real API key!
+
+    <TMS>
+        <Title>Opencyclemap</Title>
+        <MinZoomLevel>1</MinZoomLevel>
+        <MaxZoomLevel>1024</MaxZoomLevel>
+        <Layer idx="0">
+            <ServerUrl>https://tile.thunderforest.com/cycle/%1/%2/%3.png?apikey=abcdef01234567890123456789abcdef</ServerUrl>
+        </Layer>
+        <RawHeader>
+            <Value name="User-Agent">QMapShack</Value>
+        </RawHeader>
+        <Copyright>Map data: (c) OpenStreetMap contributors, ODbL | Rendering: (c) OpenCycleMap , CC-BY-SA</Copyright>
+    </TMS>
+
+After you modify the *"OpenCycleMap.tms"* file, reload the maps folder as usual, and then activate the *OpenCycleMaps* map.
+
+![image](images/080_OpenCycleMap_With_API_Key.png)
+
+
 
 # TO DO
 
