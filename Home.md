@@ -104,7 +104,7 @@ Once the map is copied into place, you must reload the maps list before you can 
 
 # Adding Google Satellite Map Support
 
-Google clearly forbids using redistributing their mapping data for commercial use, but you are probably okay to make personal use of it.  The WorldSat imagery is so good that you probably don't need to use Google data; however, if you want to use Google imagery, then add a file called something like *"google.tms"* to your *"Maps"* folder, and place this in the file:
+Google clearly forbids redistributing their mapping data for commercial purposes, but you are probably okay to make personal use of it.  The WorldSat imagery is so good that you really don't need to use Google data; however, if you want to use Google imagery, then add a file called something like *"google.tms"* to your *"Maps"* folder, and place this in the file:
 
     <TMS>
         <Title>Google</Title>
